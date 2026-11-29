@@ -1,7 +1,7 @@
 from contextlib import asynccontextmanager
 
 import uvicorn
-from fastapi import FastAPI, Depends
+from fastapi import FastAPI
 
 from core.config import settings
 from db.db_helper import db_helper
@@ -11,6 +11,8 @@ from routers.categories import router as category_router
 from routers.suppliers import router as supplier_router
 from routers.users import router as users_router
 from routers.parts import router as parts_router
+from routers.operations import router as operations_router
+from routers.repair_requests import router as repair_requests_router
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -26,6 +28,8 @@ main_app.include_router(category_router)
 main_app.include_router(supplier_router)
 main_app.include_router(users_router)
 main_app.include_router(parts_router)
+main_app.include_router(operations_router)
+main_app.include_router(repair_requests_router)
 
 if __name__ == "__main__":
     uvicorn.run('main:main_app',
