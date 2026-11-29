@@ -1,11 +1,11 @@
-from typing import TypeVar, Generic
+from typing import TypeVar, Generic, Sequence
 
 from pydantic import BaseModel
 
 T = TypeVar("T")
 
 class Page(BaseModel, Generic[T]):
-    items: list[T]
+    items: Sequence[T]
     total: int
     limit: int
     offset: int
