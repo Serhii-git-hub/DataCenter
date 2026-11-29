@@ -48,6 +48,7 @@ async def get_operations(
         query = query.where(Operations.created_at <= date_to)
 
     total = await session.scalar(select(func.count()).select_from(query.subquery()))
+
     result = await session.execute(query.order_by(Operations.created_at.desc()).limit(limit).offset(offset))
 
     return Page(items = result.scalars().all() , total = total, limit =limit, offset =offset)
