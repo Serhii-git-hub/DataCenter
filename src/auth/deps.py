@@ -5,7 +5,7 @@ from fastapi import Depends, HTTPException
 from fastapi.security import OAuth2PasswordBearer
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from auth.security import decode_token
+from src.auth.security import decode_token
 from db.db_helper import db_helper
 from model.users import User
 
