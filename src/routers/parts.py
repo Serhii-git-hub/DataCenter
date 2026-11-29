@@ -1,4 +1,3 @@
-from typing import List
 
 from fastapi import APIRouter, HTTPException, Depends, Query
 from sqlalchemy import select, func
@@ -42,7 +41,7 @@ async def get_parts(
 
 @router.get("/{part_id}", response_model=PartRead)
 async def get_part_by_id(part_id: int,
-                         user: User = Depends(require_roles("admin", "storekeeper" , "master")),
+                         _: User = Depends(require_roles("admin", "storekeeper" , "master")),
                          session: AsyncSession = Depends(db_helper.session_getter)
                          ):
     part = await session.get(Part, part_id)
