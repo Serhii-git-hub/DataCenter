@@ -1,5 +1,5 @@
 import client from './client'
-import type {User} from "../types/User.ts";
+import type {User} from "../types";
 
 
 export async function login(username: string,
