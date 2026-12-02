@@ -4,14 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8136436-fd1d-465d-aa14-a0aacfe68274" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+    <list default="true" id="a8136436-fd1d-465d-aa14-a0aacfe68274" name="Changes" comment="create component ProtectedRoute.tsx">
+      <change afterPath="$PROJECT_DIR$/frontend/src/pages/LoginPage.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/App.css" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/App.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/App.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/index.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tsconfig.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/main.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/main.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,70 +19,86 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="TypeScript File" />
+        <option value="TypeScript JSX File" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Serhii-git-hub&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Serhii-git-hub/DataCenter.git&quot;,
+    &quot;accountId&quot;: &quot;bf654df0-497c-4122-8a10-1c0fffbed9de&quot;
+  }
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000008173997332" />
-      <entry key="S5" value="1.0266637467298536" />
-      <entry key="S10" value="1.95417168136186" />
-      <entry key="S30" value="15.270861100818664" />
-      <entry key="S60" value="41.00552931936" />
-      <entry key="M2" value="85.01289689669422" />
-      <entry key="M5" value="149.05599333306932" />
-      <entry key="M10" value="184.53574778967044" />
-      <entry key="M15" value="198.81093194933788" />
-      <entry key="M30" value="214.5689151699807" />
-      <entry key="H1" value="223.0623397616331" />
-      <entry key="H2" value="227.47391413135125" />
-      <entry key="H4" value="229.72242045042688" />
-      <entry key="D1" value="231.61836520320816" />
-      <entry key="W1" value="231.94543057505606" />
+      <entry key="S2" value="1.0000044651794084" />
+      <entry key="S5" value="1.0094333966521067" />
+      <entry key="S10" value="1.1515797508665946" />
+      <entry key="S30" value="2.0978673166103325" />
+      <entry key="S60" value="3.363321955747252" />
+      <entry key="M2" value="8.455574208439087" />
+      <entry key="M5" value="35.01520466617413" />
+      <entry key="M10" value="83.30970266805095" />
+      <entry key="M15" value="133.6326698381419" />
+      <entry key="M30" value="290.85121740064733" />
+      <entry key="H1" value="555.850446383569" />
+      <entry key="H2" value="858.5542066942713" />
+      <entry key="H4" value="1103.436724583835" />
+      <entry key="D1" value="1384.7772295322186" />
+      <entry key="W1" value="1442.142281482577" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="3.336567556670574E-134" />
-      <entry key="MS500" value="2.016786773650563E-27" />
-      <entry key="S2" value="2.1191660908855657E-7" />
-      <entry key="S5" value="0.0021402573563431473" />
-      <entry key="S10" value="0.04626291556250154" />
-      <entry key="S30" value="0.3589861276558589" />
-      <entry key="S60" value="0.5991545106697094" />
-      <entry key="M2" value="0.7740507158253322" />
-      <entry key="M5" value="0.9026258493019533" />
-      <entry key="M10" value="0.9500662341657835" />
-      <entry key="M15" value="0.9664274468320313" />
-      <entry key="M30" value="0.983070418043403" />
-      <entry key="H1" value="0.9914990761687087" />
-      <entry key="H2" value="0.9957404662705583" />
-      <entry key="H4" value="0.9978679603387205" />
-      <entry key="D1" value="0.999644343978357" />
-      <entry key="W1" value="0.999949184250843" />
+      <entry key="MS100" value="1.3998685165329969E-288" />
+      <entry key="MS500" value="2.6866893219093746E-58" />
+      <entry key="S2" value="4.0485952599971156E-15" />
+      <entry key="S5" value="1.749531413973352E-6" />
+      <entry key="S10" value="0.0013227025133763168" />
+      <entry key="S30" value="0.11136085500335348" />
+      <entry key="S60" value="0.3746987215058447" />
+      <entry key="M2" value="0.9140950303692542" />
+      <entry key="M5" value="3.2692758952395886" />
+      <entry key="M10" value="7.497728382963709" />
+      <entry key="M15" value="10.924258952185788" />
+      <entry key="M30" value="18.102698045877236" />
+      <entry key="H1" value="26.788182839822927" />
+      <entry key="H2" value="35.39358991133439" />
+      <entry key="H4" value="41.96395869718974" />
+      <entry key="D1" value="49.278800571860764" />
+      <entry key="W1" value="50.748145221034754" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.334481888696528" />
-      <entry key="MS500" value="0.8032939967570338" />
-      <entry key="S2" value="0.9467145403559939" />
-      <entry key="S5" value="1.006508954336647" />
-      <entry key="S10" value="1.9819282489192547" />
-      <entry key="S30" value="15.603637420383418" />
-      <entry key="S60" value="41.581355806855754" />
-      <entry key="M2" value="85.76783368129472" />
-      <entry key="M5" value="149.94369656658304" />
-      <entry key="M10" value="185.475224158759" />
-      <entry key="M15" value="199.76929819584618" />
-      <entry key="M30" value="215.54734776323485" />
-      <entry key="H1" value="224.05134441284684" />
-      <entry key="H2" value="228.4683601679843" />
-      <entry key="H4" value="230.71962894839606" />
-      <entry key="D1" value="232.6178978968539" />
-      <entry key="W1" value="232.94536376613263" />
+      <entry key="MS100" value="0.0022280541325555145" />
+      <entry key="MS500" value="0.294839148065304" />
+      <entry key="S2" value="0.7368822160119246" />
+      <entry key="S5" value="0.8933899773650346" />
+      <entry key="S10" value="1.08670938092197" />
+      <entry key="S30" value="2.1724562173480515" />
+      <entry key="S60" value="3.706831485334174" />
+      <entry key="M2" value="9.324895740616466" />
+      <entry key="M5" value="38.20579502768576" />
+      <entry key="M10" value="90.70890207808677" />
+      <entry key="M15" value="144.4457161019216" />
+      <entry key="M30" value="308.8286887340127" />
+      <entry key="H1" value="582.5261648130664" />
+      <entry key="H2" value="893.8673476981297" />
+      <entry key="H4" value="1145.3516197905901" />
+      <entry key="D1" value="1434.046275278978" />
+      <entry key="W1" value="1492.888988888193" />
     </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 2,
@@ -96,25 +109,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Node.js.in.ts.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "frontend-part",
-    "javascript.preferred.runtime.type.id": "node",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_interpreter_path": "C:/Users/Сергій/AppData/Roaming/JetBrains/WebStorm2026.2/node/versions/26.13.1/node",
-    "nodejs_package_manager_path": "npm",
-    "ts.external.directory.path": "C:\\Users\\Сергій\\WebstormProjects\\servicecenter\\frontend\\node_modules\\@typescript\\typescript-win32-x64\\lib"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.User.ts.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.in.ts.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;frontend-part&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;C:/Users/Сергій/AppData/Roaming/JetBrains/WebStorm2026.2/node/versions/26.13.1/node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\Сергій\\WebstormProjects\\servicecenter\\frontend\\node_modules\\@typescript\\typescript-win32-x64\\lib&quot;
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Сергій\WebstormProjects\servicecenter\frontend\src\context" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -130,11 +151,101 @@
       <option name="presentableId" value="Default" />
       <updated>1795983874529</updated>
       <workItem from="1795983875531" duration="275000" />
-      <workItem from="1795984189220" duration="663000" />
+      <workItem from="1795984189220" duration="1835000" />
+      <workItem from="1796061894451" duration="1253000" />
+      <workItem from="1796135819301" duration="1190000" />
+      <workItem from="1796154822302" duration="63000" />
+      <workItem from="1796165156094" duration="4011000" />
+      <workItem from="1796202815316" duration="3927000" />
     </task>
+    <task id="LOCAL-00001" summary="delete unnecessary files">
+      <option name="closed" value="true" />
+      <created>1795984905383</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1795984905383</updated>
+    </task>
+    <task id="LOCAL-00002" summary="add logic how to store token in local store">
+      <option name="closed" value="true" />
+      <created>1796062569784</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796062569784</updated>
+    </task>
+    <task id="LOCAL-00003" summary="create auth.ts">
+      <option name="closed" value="true" />
+      <created>1796136888624</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796136888624</updated>
+    </task>
+    <task id="LOCAL-00004" summary="create User interface">
+      <option name="closed" value="true" />
+      <created>1796136907339</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796136907339</updated>
+    </task>
+    <task id="LOCAL-00005" summary="create types">
+      <option name="closed" value="true" />
+      <created>1796166423769</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796166423769</updated>
+    </task>
+    <task id="LOCAL-00006" summary="change type import from Index to User">
+      <option name="closed" value="true" />
+      <created>1796166485891</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796166485891</updated>
+    </task>
+    <task id="LOCAL-00007" summary="create api.ts with endpoints">
+      <option name="closed" value="true" />
+      <created>1796205331417</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796205331417</updated>
+    </task>
+    <task id="LOCAL-00008" summary="create authContext">
+      <option name="closed" value="true" />
+      <created>1796205350011</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796205350011</updated>
+    </task>
+    <task id="LOCAL-00009" summary="create component ProtectedRoute.tsx">
+      <option name="closed" value="true" />
+      <created>1796205861318</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796205861318</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="delete unnecessary files" />
+    <MESSAGE value="add logic how to store token in local store" />
+    <MESSAGE value="create auth.ts" />
+    <MESSAGE value="create User interface" />
+    <MESSAGE value="create types" />
+    <MESSAGE value="change type import from Index to User" />
+    <MESSAGE value="create api.ts with endpoints" />
+    <MESSAGE value="create authContext" />
+    <MESSAGE value="create component ProtectedRoute.tsx" />
+    <option name="LAST_COMMIT_MESSAGE" value="create component ProtectedRoute.tsx" />
   </component>
 </project>
