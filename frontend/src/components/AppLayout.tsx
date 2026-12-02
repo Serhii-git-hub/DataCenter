@@ -1,6 +1,6 @@
 import {Button, Layout, Menu} from 'antd';
 import type {Role} from "../types";
-import {useAuth} from "../context/authcontex.tsx";
+import {useAuth} from "../context/AuthContex.tsx";
 import {Outlet, useNavigate, useLocation} from "react-router-dom";
 
 const {Header, Sider, Content} = Layout;
