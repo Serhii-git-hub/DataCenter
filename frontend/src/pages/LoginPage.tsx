@@ -1,4 +1,4 @@
-import {useAuth} from "../context/authcontex.tsx";
+import {useAuth} from "../context/AuthContex.tsx";
 import {Navigate, useNavigate} from "react-router-dom";
 import {errorText} from "../api/api.ts";
 import {message, Card, Form, Input, Button} from "antd";
