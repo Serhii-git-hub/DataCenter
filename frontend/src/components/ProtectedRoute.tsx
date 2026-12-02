@@ -1,7 +1,7 @@
 import type {ReactNode} from "react";
 import type {Role} from "../types";
 import {Spin} from "antd";
-import {useAuth} from "../context/authcontex.tsx";
+import {useAuth} from "../context/AuthContex.tsx";
 import {Navigate} from "react-router-dom";
 
 interface Props{
