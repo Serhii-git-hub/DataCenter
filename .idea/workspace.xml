@@ -4,11 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8136436-fd1d-465d-aa14-a0aacfe68274" name="Changes" comment="create component ProtectedRoute.tsx">
-      <change afterPath="$PROJECT_DIR$/frontend/src/pages/LoginPage.tsx" afterDir="false" />
+    <list default="true" id="a8136436-fd1d-465d-aa14-a0aacfe68274" name="Changes" comment="create PartsPage.tsx">
+      <change afterPath="$PROJECT_DIR$/frontend/src/pages/OperationsPage.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/pages/ReportsPage.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/App.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/App.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/AppLayout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/AppLayout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/ProtectedRoute.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/ProtectedRoute.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/context/authcontex.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/context/AuthContex.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/main.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/main.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/LoginPage.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/LoginPage.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/SuppliersPage.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/SuppliersPage.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -18,8 +26,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="TypeScript File" />
         <option value="TypeScript JSX File" />
+        <option value="TypeScript File" />
       </list>
     </option>
   </component>
@@ -41,60 +49,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000044651794084" />
-      <entry key="S5" value="1.0094333966521067" />
-      <entry key="S10" value="1.1515797508665946" />
-      <entry key="S30" value="2.0978673166103325" />
-      <entry key="S60" value="3.363321955747252" />
-      <entry key="M2" value="8.455574208439087" />
-      <entry key="M5" value="35.01520466617413" />
-      <entry key="M10" value="83.30970266805095" />
-      <entry key="M15" value="133.6326698381419" />
-      <entry key="M30" value="290.85121740064733" />
-      <entry key="H1" value="555.850446383569" />
-      <entry key="H2" value="858.5542066942713" />
-      <entry key="H4" value="1103.436724583835" />
-      <entry key="D1" value="1384.7772295322186" />
-      <entry key="W1" value="1442.142281482577" />
+      <entry key="MS500" value="1.0000000000155453" />
+      <entry key="S2" value="1.0044756938826411" />
+      <entry key="S5" value="1.2591812933408122" />
+      <entry key="S10" value="2.128753182043321" />
+      <entry key="S30" value="5.043390558590461" />
+      <entry key="S60" value="8.122372190005768" />
+      <entry key="M2" value="13.849330916870954" />
+      <entry key="M5" value="28.235256009154597" />
+      <entry key="M10" value="58.7158341038117" />
+      <entry key="M15" value="98.55792994308298" />
+      <entry key="M30" value="239.36924307122226" />
+      <entry key="H1" value="521.9455334117237" />
+      <entry key="H2" value="918.9548502723699" />
+      <entry key="H4" value="1294.3310967674408" />
+      <entry key="D1" value="1779.9296392427943" />
+      <entry key="W1" value="1885.6188233194096" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.3998685165329969E-288" />
-      <entry key="MS500" value="2.6866893219093746E-58" />
-      <entry key="S2" value="4.0485952599971156E-15" />
-      <entry key="S5" value="1.749531413973352E-6" />
-      <entry key="S10" value="0.0013227025133763168" />
-      <entry key="S30" value="0.11136085500335348" />
-      <entry key="S60" value="0.3746987215058447" />
-      <entry key="M2" value="0.9140950303692542" />
-      <entry key="M5" value="3.2692758952395886" />
-      <entry key="M10" value="7.497728382963709" />
-      <entry key="M15" value="10.924258952185788" />
-      <entry key="M30" value="18.102698045877236" />
-      <entry key="H1" value="26.788182839822927" />
-      <entry key="H2" value="35.39358991133439" />
-      <entry key="H4" value="41.96395869718974" />
-      <entry key="D1" value="49.278800571860764" />
-      <entry key="W1" value="50.748145221034754" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.0923499062351797E-194" />
+      <entry key="S5" value="4.718121022853578E-78" />
+      <entry key="S10" value="4.102805566608367E-39" />
+      <entry key="S30" value="4.3034254372939416E-13" />
+      <entry key="S60" value="1.7851647165584103E-6" />
+      <entry key="M2" value="0.005113294897274353" />
+      <entry key="M5" value="0.8456434264011253" />
+      <entry key="M10" value="5.59341984203488" />
+      <entry key="M15" value="11.401532142127593" />
+      <entry key="M30" value="26.55958314854113" />
+      <entry key="H1" value="46.19302279383777" />
+      <entry key="H2" value="65.95509444137801" />
+      <entry key="H4" value="81.54704862295141" />
+      <entry key="D1" value="99.62444270177693" />
+      <entry key="W1" value="103.35674489156868" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0022280541325555145" />
-      <entry key="MS500" value="0.294839148065304" />
-      <entry key="S2" value="0.7368822160119246" />
-      <entry key="S5" value="0.8933899773650346" />
-      <entry key="S10" value="1.08670938092197" />
-      <entry key="S30" value="2.1724562173480515" />
-      <entry key="S60" value="3.706831485334174" />
-      <entry key="M2" value="9.324895740616466" />
-      <entry key="M5" value="38.20579502768576" />
-      <entry key="M10" value="90.70890207808677" />
-      <entry key="M15" value="144.4457161019216" />
-      <entry key="M30" value="308.8286887340127" />
-      <entry key="H1" value="582.5261648130664" />
-      <entry key="H2" value="893.8673476981297" />
-      <entry key="H4" value="1145.3516197905901" />
-      <entry key="D1" value="1434.046275278978" />
-      <entry key="W1" value="1492.888988888193" />
+      <entry key="MS100" value="1.7402335636258778E-10" />
+      <entry key="MS500" value="0.011171757715706925" />
+      <entry key="S2" value="0.3287897409916234" />
+      <entry key="S5" value="0.8767850316295646" />
+      <entry key="S10" value="1.8817167345247214" />
+      <entry key="S30" value="4.916652557531924" />
+      <entry key="S60" value="8.04346130005594" />
+      <entry key="M2" value="13.806451229344816" />
+      <entry key="M5" value="29.05283454839036" />
+      <entry key="M10" value="64.27312545756871" />
+      <entry key="M15" value="109.90985211835827" />
+      <entry key="M30" value="265.8521624228493" />
+      <entry key="H1" value="568.0468342355193" />
+      <entry key="H2" value="984.8292780830104" />
+      <entry key="H4" value="1375.8225496503017" />
+      <entry key="D1" value="1879.5417206601746" />
+      <entry key="W1" value="1988.973709293009" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -157,6 +165,10 @@
       <workItem from="1796154822302" duration="63000" />
       <workItem from="1796165156094" duration="4011000" />
       <workItem from="1796202815316" duration="3927000" />
+      <workItem from="1796213065330" duration="4262000" />
+      <workItem from="1796217371619" duration="319000" />
+      <workItem from="1796217839101" duration="225000" />
+      <workItem from="1796229204249" duration="435000" />
     </task>
     <task id="LOCAL-00001" summary="delete unnecessary files">
       <option name="closed" value="true" />
@@ -230,7 +242,87 @@
       <option name="project" value="LOCAL" />
       <updated>1796205861318</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="create LoginPage.tsx">
+      <option name="closed" value="true" />
+      <created>1796213360092</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796213360092</updated>
+    </task>
+    <task id="LOCAL-00011" summary="install antd">
+      <option name="closed" value="true" />
+      <created>1796213382229</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1796213382229</updated>
+    </task>
+    <task id="LOCAL-00012" summary="remove unused index.css">
+      <option name="closed" value="true" />
+      <created>1796213406406</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796213406406</updated>
+    </task>
+    <task id="LOCAL-00013" summary="create CrudPage.tsx">
+      <option name="closed" value="true" />
+      <created>1796214355679</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1796214355679</updated>
+    </task>
+    <task id="LOCAL-00014" summary="create CategoriesPage.tsx">
+      <option name="closed" value="true" />
+      <created>1796214367202</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1796214367202</updated>
+    </task>
+    <task id="LOCAL-00015" summary="create AppLayout.tsx">
+      <option name="closed" value="true" />
+      <created>1796215304197</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1796215304197</updated>
+    </task>
+    <task id="LOCAL-00016" summary="create SuppliersPage.tsx">
+      <option name="closed" value="true" />
+      <created>1796215704441</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1796215704441</updated>
+    </task>
+    <task id="LOCAL-00017" summary="create RequestPage.tsx">
+      <option name="closed" value="true" />
+      <created>1796216050979</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1796216050979</updated>
+    </task>
+    <task id="LOCAL-00018" summary="create UsersPage.tsx">
+      <option name="closed" value="true" />
+      <created>1796216062258</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1796216062258</updated>
+    </task>
+    <task id="LOCAL-00019" summary="create PartsPage.tsx">
+      <option name="closed" value="true" />
+      <created>1796216081712</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1796216081712</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -246,6 +338,16 @@
     <MESSAGE value="create api.ts with endpoints" />
     <MESSAGE value="create authContext" />
     <MESSAGE value="create component ProtectedRoute.tsx" />
-    <option name="LAST_COMMIT_MESSAGE" value="create component ProtectedRoute.tsx" />
+    <MESSAGE value="create LoginPage.tsx" />
+    <MESSAGE value="install antd" />
+    <MESSAGE value="remove unused index.css" />
+    <MESSAGE value="create CrudPage.tsx" />
+    <MESSAGE value="create CategoriesPage.tsx" />
+    <MESSAGE value="create AppLayout.tsx" />
+    <MESSAGE value="create SuppliersPage.tsx" />
+    <MESSAGE value="create RequestPage.tsx" />
+    <MESSAGE value="create UsersPage.tsx" />
+    <MESSAGE value="create PartsPage.tsx" />
+    <option name="LAST_COMMIT_MESSAGE" value="create PartsPage.tsx" />
   </component>
 </project>
