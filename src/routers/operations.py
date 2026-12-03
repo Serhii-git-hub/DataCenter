@@ -5,7 +5,7 @@ from sqlalchemy import select, func
 from sqlalchemy.ext.asyncio import AsyncSession
 from starlette import status
 
-from auth.deps import require_roles
+from src.auth.deps import require_roles
 from db.db_helper import db_helper
 from model import User, Operations
 from schemas.common import Page

@@ -2,7 +2,7 @@ from datetime import datetime
 from fastapi import APIRouter, Depends, Response
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from auth.deps import require_roles
+from src.auth.deps import require_roles
 from core.report_builder import build_stock_report, build_shortage_report, build_movement_report, build_request_usage_report
 from db.db_helper import db_helper
 from model import User
@@ -17,7 +17,7 @@ async def get_stock_report(
         _: User = Depends(require_roles('admin', 'storekeeper', 'master')),
         session: AsyncSession = Depends(db_helper.session_getter)
 ):
-    return await build_stock_report(category_id, session)
+    return await build_stock_report(session, category_id)
 
 @router.get("/stock/pdf")
 async def get_stock_pdf(category_id: int | None = None,
@@ -87,7 +87,7 @@ async def get_movement_pdf(
     return Response(content=pdf, media_type="application/pdf",
                     headers={"Content-Disposition": 'attachment; filename="movements_report.pdf"'})
 
-@router.get('/request_usage', response_model = RequestUsageReport)
+@router.get('/request-usage', response_model = RequestUsageReport)
 async def get_request_usage_report(
         date_from: datetime | None = None,
         date_to: datetime | None = None,
