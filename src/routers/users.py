@@ -7,8 +7,8 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.ext.asyncio import AsyncSession
 from starlette import status
 
-from auth.deps import require_roles
-from auth.security import hash_password
+from src.auth.deps import require_roles
+from src.auth.security import hash_password
 from db.db_helper import db_helper
 from model import User
 from schemas.user import UserRead, UserCreate, UserUpdate
