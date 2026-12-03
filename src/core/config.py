@@ -30,6 +30,6 @@ class Settings(BaseSettings):
     run_config: RunConfig = RunConfig()
     database_config: DataBaseConfig
     auth_config: AuthConfig
-
+    test_database_url: str | None = None
 
 settings = Settings()
